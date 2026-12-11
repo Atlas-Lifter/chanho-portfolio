@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정찬호 포트폴리오</title>
+<meta name="claude:search" content="한 사람의 경력과 프로젝트를 담은 개인 포트폴리오 웹사이트입니다. 전시와 리서치, 교육 경력 타임라인, 직접 만든 운동 기록 앱과 중국어 학습 앱 소개, 보디빌딩 대회 활동, 어학 성적과 증명서 갤러리를 스크롤하며 볼 수 있습니다. 진한 청록색 띠와 흰 바탕, 휴대폰 화면 갤러리로 구성된 이력서형 사이트입니다.">
+<meta name="description" content="정찬호 | 전시 현장 운영, 해외 기준 리서치, 교육 지원 경력과 직접 기획해 만든 AI 웹앱 두 개를 소개하는 포트폴리오입니다.">
+<meta property="og:title" content="정찬호 포트폴리오">
+<meta property="og:description" content="전시 현장 운영, 해외 기준 리서치, 교육 지원 경력과 직접 만든 AI 웹앱 두 개">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F5F66'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'%3ECH%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="vendor/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Pretendard Variable";font-weight:45 920;font-style:normal;font-display:swap;src:url(vendor/PretendardVariable.woff2) format("woff2-variations")}
+/* VOICE: 차분하고 단정한 이력서, 그러나 무대 위 선수처럼 힘 있게
+   IDEA: 대회 출전 카드처럼 한 사람의 기록을 넘겨 보는 경력 파일
+   PICTURE: 첫 화면에 박람회 현장, 무대 사진, 직접 만든 앱 화면을 겹친 콜라주
+   COLOUR and TYPE: 진한 청록 띠와 흰 바탕, 코랄 포인트 하나 / Pretendard
+   LAYOUT: 띠 단위 섹션, 1200px 안에서 2단, 600px 아래에서 한 줄로 */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1619);--ink:light-dark(#14232f,#e7eef0);--mute:light-dark(#5b6a74,#9db0b6);
+--line:light-dark(#e3e8eb,#22343a);--soft:light-dark(#eef5f5,#132327);--card:light-dark(#ffffff,#111e22);
+--teal:#0f5f66;--teal2:light-dark(#127a80,#5fc1c4);--coral:#f06a3e;--deep:#0b3f45}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,7vw,104px) 0}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:20px;line-height:1.35;margin:0;letter-spacing:-.01em}
+.lede{color:var(--mute);font-size:17px;max-width:62ch;margin:0}
+.kick{color:var(--teal2);font-weight:600;font-size:14px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer;font-family:inherit}
+.btn.fill{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(24px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<style>
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:800;font-size:18px;text-decoration:none;letter-spacing:-.02em;display:flex;align-items:center;gap:10px;flex:none}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--teal);color:#fff;font-style:normal;font-size:13px;display:grid;place-items:center}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;text-decoration:none;font-size:15px;color:var(--mute);padding:8px 10px;border-radius:8px}
+.links a:hover{color:var(--ink);background:var(--soft)}
+.nav .pdf{flex:none;min-height:38px;padding:0 14px;font-size:14px}
+@media(max-width:760px){.nav .pdf{display:none}.links{margin-left:8px}}
+</style>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>CH</i>정찬호</a>
+  <div class="links">
+    <a href="#about">소개</a><a href="#career">경력</a><a href="#projects">프로젝트</a><a href="#athlete">운동</a><a href="#credentials">학력과 자격</a><a href="#docs">증명서</a><a href="#contact">연락</a>
+  </div>
+  <a class="btn fill pdf" href="chanho-chung-portfolio.pdf" target="_blank" rel="noopener">PDF 보기</a>
+</div></nav>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 85% 20%,rgba(255,255,255,.14),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(0,0,0,.25),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(48px,6vw,88px)}
+.hero .name{font-size:15px;opacity:.85;margin-bottom:14px;letter-spacing:.02em}
+.hero h1{font-size:clamp(34px,4.6vw,54px);line-height:1.12;letter-spacing:-.03em;margin:0 0 20px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#ffd3c2}
+.hero p{font-size:17px;opacity:.9;margin:0 0 28px;max-width:52ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero .btn{border-color:rgba(255,255,255,.6)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25);font-size:14px}
+.facts b{display:block;font-size:22px;letter-spacing:-.02em}
+.facts span{opacity:.8}
+.collage{position:relative;aspect-ratio:1/1.02}
+.collage figure{position:absolute;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.c1{left:0;top:4%;width:72%;height:52%}
+.c2{right:0;top:0;width:40%;height:62%;border:5px solid rgba(255,255,255,.9)}
+.c3{left:8%;bottom:0;width:56%;height:40%}
+.c4{right:4%;bottom:3%;width:30%;height:52%;border-radius:22px!important;border:6px solid #0b1c20}
+.collage figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,30,34,.78);color:#fff;font-size:12px;padding:4px 9px;border-radius:999px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.collage{max-width:520px;width:100%;margin:0 auto}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="name">정찬호 &nbsp;Chan Ho Chung</div>
+    <h1>현장에서 사람을 잇고, 자료를 검수하고, <em>필요한 도구는 직접 만듭니다</em></h1>
+    <p>연세대학교 국제학대학원에서 국제통상, 금융, 경영(ITFM)을 공부하고 있습니다. 박람회 운영과 해외 기준 리서치, 교육 지원 경력을 쌓았고, 운동과 공부에 필요한 웹앱을 직접 기획해 만들어 지인들과 함께 쓰고 있습니다.</p>
+    <div class="cta">
+      <a class="btn fill" href="#projects">프로젝트 보기</a>
+      <a class="btn" href="chanho-chung-portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF</a>
+      <a class="btn" href="https://www.linkedin.com/in/alden0314" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="facts">
+      <div><b>975</b><span>TOEIC</span></div>
+      <div><b>105</b><span>TOEFL iBT</span></div>
+      <div><b>4급</b><span>HSK 203점</span></div>
+      <div><b>그랑프리</b><span>2025 WNGP 수원</span></div>
+    </div>
+  </div>
+  <div class="collage" aria-label="활동 사진 모음">
+    <figure class="c1"><img src="img/fair-hall.jpg" alt="해외 유학 박람회 전시장 전경"><figcaption>해외 유학 박람회 운영</figcaption></figure>
+    <figure class="c2"><img src="img/wngp.jpg" alt="2025 WNGP 수원 대회 무대" style="object-position:center 30%"><figcaption>WNGP 그랑프리</figcaption></figure>
+    <figure class="c3"><img src="img/staff-team.jpg" alt="대회 운영진 단체 사진" style="object-position:center 45%"><figcaption>대회 운영진</figcaption></figure>
+    <figure class="c4"><img src="img/gym-home.jpg" alt="GYM SPIRIT 앱 홈 화면" style="object-position:top"></figure>
+  </div>
+</div></header>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);margin-top:40px}
+.pillar{border-top:3px solid var(--teal2);padding-top:18px}
+.pillar .n{font-size:13px;color:var(--mute);margin-bottom:6px}
+.pillar p{color:var(--mute);font-size:15px;margin:10px 0 0}
+.values{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:15px;color:var(--mute)}
+.values span{background:var(--soft);color:var(--ink);padding:7px 14px;border-radius:999px;font-weight:600}
+@media(max-width:900px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pillars{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap">
+  <div class="kick">소개</div>
+  <h2 class="rv">사람과 자료 사이에서 일이 매끄럽게 돌아가게 만드는 사람</h2>
+  <p class="lede rv">전시장에서는 참가업체와 방문객을, 연구소에서는 해외 표준 문서를, 교실에서는 학생을 마주했습니다. 맡은 자리에서 필요한 일을 먼저 찾고, 반복되는 불편은 도구를 만들어 해결해 왔습니다.</p>
+  <div class="pillars">
+    <div class="pillar rv"><div class="n">전시와 대외 소통</div><h3>현장 운영</h3><p>산업 전시와 해외 유학 박람회에서 참가업체와 해외 바이어를 응대하고, 견적서와 납품 서류 작성을 지원했습니다.</p></div>
+    <div class="pillar rv"><div class="n">리서치</div><h3>해외 기준과 자료 검수</h3><p>해외 표준화기관의 소비자안전 표준을 조사해 기존 기준과 비교하고, 설문과 수치 자료를 대조해 검수했습니다.</p></div>
+    <div class="pillar rv"><div class="n">교육</div><h3>수업과 참가자 지원</h3><p>국제교육 프로그램 조교, 영어체육 강사, 온라인 학습멘토로 학습자 수준에 맞춰 설명하고 운영을 도왔습니다.</p></div>
+    <div class="pillar rv"><div class="n">프로젝트</div><h3>AI 웹앱 기획과 개발</h3><p>운동 기록 앱과 중국어 학습 앱을 직접 기획하고 AI와 함께 구현해, 실제 사용자 의견을 반영하며 다듬고 있습니다.</p></div>
+  </div>
+  <div class="values rv">일할 때 지키는 기준 <span>책임감</span><span>겸손함</span><span>예의</span><span>성실</span><span>꾸준함</span></div>
+</div></section>
+
+<!-- ============ CAREER ============ -->
+<style>
+#career{background:var(--soft)}
+.tl{margin-top:44px;display:grid;gap:22px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;background:var(--card);border-radius:20px;padding:clamp(20px,2.6vw,32px);border:1px solid var(--line)}
+.job .when{font-size:14px;color:var(--mute);line-height:1.5}
+.job .when b{display:block;font-size:15px;color:var(--teal2);margin-bottom:4px}
+.job .org{font-size:14px;color:var(--mute);margin:4px 0 12px}
+.job ul{margin:0;padding-left:18px;color:var(--ink);font-size:15px}
+.job li{margin:4px 0}
+.job li::marker{color:var(--coral)}
+.pics{display:flex;gap:10px;margin-top:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.pics button{flex:0 0 auto;width:min(220px,46%);aspect-ratio:4/3;border:0;padding:0;border-radius:12px;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;background:var(--line)}
+.pics img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.pics button:hover img{transform:scale(1.05)}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--coral);border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+@media(max-width:720px){.job{grid-template-columns:1fr;gap:10px}}
+</style>
+<section class="band" id="career"><div class="wrap">
+  <div class="kick">경력</div>
+  <h2 class="rv">현장, 연구, 교육을 오가며 쌓은 경험</h2>
+  <p class="lede rv">최근 경력부터 정리했습니다. 각 경력의 증명서는 아래 증명서 갤러리에서 확인할 수 있습니다.</p>
+  <div class="tl" id="jobs"></div>
+</div></section>
+
+<!-- ============ PROJECTS ============ -->
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:start;margin-top:56px}
+.proj + .proj{margin-top:96px;padding-top:72px;border-top:1px solid var(--line)}
+.proj.flip .info{order:2}
+.proj .info h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.02em}
+.proj .sub{color:var(--teal2);font-weight:600;margin:8px 0 16px}
+.proj .desc{color:var(--mute);margin:0 0 22px}
+.feat{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px}
+.feat li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:15px}
+.feat li b{display:block}
+.feat li span{color:var(--mute)}
+.feat svg{width:22px;height:22px;color:var(--teal2);margin-top:2px}
+.stack{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
+.stack span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--mute)}
+.stack span.k{background:var(--teal);border-color:var(--teal);color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.gal{position:relative}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 18px;scrollbar-width:thin}
+.phone{flex:0 0 auto;width:min(230px,62%);scroll-snap-align:center;margin:0}
+.phone .scr{aspect-ratio:375/760;border-radius:28px;overflow:hidden;border:7px solid #0e1a1e;background:#0e1a1e;box-shadow:0 18px 40px rgba(10,40,45,.22)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.phone figcaption{font-size:14px;margin-top:10px;line-height:1.45}
+.phone figcaption b{display:block}
+.phone figcaption span{color:var(--mute);font-size:13px}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.galnav button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.stats div{background:var(--soft);border-radius:14px;padding:14px}
+.stats b{display:block;font-size:22px;letter-spacing:-.02em;color:var(--teal2)}
+.stats span{font-size:13px;color:var(--mute)}
+@media(max-width:900px){.proj{grid-template-columns:1fr}.proj.flip .info{order:0}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <div class="kick">프로젝트</div>
+  <h2 class="rv">직접 기획하고 AI와 함께 만든 웹앱 두 개</h2>
+  <p class="lede rv">두 앱 모두 기획과 기능 설계는 직접 하고, 코드 구현은 AI와 함께 진행했습니다. 실제로 배포되어 있어 아래 버튼으로 바로 열어 볼 수 있습니다.</p>
+
+  <article class="proj">
+    <div class="info rv">
+      <h3>GYM SPIRIT</h3>
+      <div class="sub">운동 기록부터 AI 코칭까지, 운동 기록 웹앱</div>
+      <p class="desc">운동을 오래 해오며 필요하다고 느낀 기능을 직접 기획했습니다. 혼자 쓰는 기록 앱에서 출발해 서버와 회원 기능, 카메라 자세 체크와 NVIDIA AI 코치를 더했고, 최근에는 화면을 전반적으로 다듬고 식품의약품안전처 영양 데이터를 연동했습니다.</p>
+      <div class="stats"><div><b>59,010</b><span>연동한 식약처 영양 정보</span></div><div><b>11가지</b><span>카메라 자세 체크 종목</span></div><div><b>5단계</b><span>기록 앱에서 코칭 앱까지</span></div></div>
+      <ul class="feat" id="gymFeat"></ul>
+      <div class="stack"><span>React</span><span>Vite</span><span>Tailwind CSS</span><span class="k">Supabase</span><span class="k">Vercel</span><span class="k">NVIDIA AI</span><span class="k">MediaPipe</span><span class="k">식약처 공공데이터</span><span>PWA</span></div>
+      <div class="acts">
+        <a class="btn fill" href="https://gym-spirit.vercel.app/" target="_blank" rel="noopener">앱 열기 gym-spirit.vercel.app</a>
+        <button class="btn live" data-src="https://gym-spirit.vercel.app/" data-name="GYM SPIRIT" hidden>여기서 바로 체험</button>
+      </div>
+    </div>
+    <div class="gal rv"><div class="rail" id="gymRail"></div><div class="galnav"><button data-rail="gymRail" data-d="-1" aria-label="이전 화면"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><button data-rail="gymRail" data-d="1" aria-label="다음 화면"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+  </article>
+
+  <article class="proj flip">
+    <div class="info rv">
+      <h3>HSK 중국어 학습 웹앱</h3>
+      <div class="sub">AI가 만들고 AI가 다시 검증하는 HSK 5급 문제</div>
+      <p class="desc">HSK 5급 시험 형식에 맞춰, 중국어를 공부하며 필요하다고 느낀 기능을 직접 기획했습니다. 매일의 학습 계획, 간격 반복 단어 카드, 실전 모의고사, 받아쓰기와 타이핑 훈련을 한곳에 모았고, AI가 만든 문제는 다른 AI가 한 번 더 풀어 검증합니다.</p>
+      <div class="stats"><div><b>9,238</b><span>HSK 단어</span></div><div><b>500</b><span>모의고사 문제</span></div><div><b>8,972</b><span>받아쓰기 문장</span></div></div>
+      <ul class="feat" id="cnFeat"></ul>
+      <div class="stack"><span>React</span><span>Vite</span><span class="k">Supabase</span><span class="k">Vercel</span><span class="k">Google Gemini</span><span class="k">ChatGPT 연동</span><span class="k">FSRS 알고리즘</span><span>PWA</span></div>
+      <div class="acts">
+        <a class="btn fill" href="https://chinese-study-phi.vercel.app/" target="_blank" rel="noopener">앱 열기 chinese-study-phi.vercel.app</a>
+        <button class="btn live" data-src="https://chinese-study-phi.vercel.app/" data-name="HSK 중국어 학습 웹앱" hidden>여기서 바로 체험</button>
+      </div>
+    </div>
+    <div class="gal rv"><div class="rail" id="cnRail"></div><div class="galnav"><button data-rail="cnRail" data-d="-1" aria-label="이전 화면"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><button data-rail="cnRail" data-d="1" aria-label="다음 화면"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button></div></div>
+  </article>
+</div></section>
+
+<!-- ============ ATHLETE ============ -->
+<style>
+#athlete{background:#0c2327;color:#eaf3f4}
+#athlete .kick{color:#7fd0d2}
+#athlete .lede{color:#b5c8cb}
+.ath{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:44px}
+.tile{position:relative;border-radius:18px;overflow:hidden;background:#13343a;border:0;padding:0;cursor:zoom-in;color:inherit;text-align:left;font-family:inherit}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.04)}
+.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(5,20,23,.88));font-size:14px;color:#d8e6e8}
+.tile .cap b{display:block;font-size:18px;color:#fff;margin-bottom:2px}
+.t1{grid-column:span 4;aspect-ratio:3/4}.t2{grid-column:span 8;aspect-ratio:16/9.6}
+.t3{grid-column:span 7;aspect-ratio:16/9}.t4{grid-column:span 5;aspect-ratio:4/3.4}
+.t5{grid-column:span 4;aspect-ratio:1}.t6{grid-column:span 4;aspect-ratio:1}.t7{grid-column:span 4;aspect-ratio:1}
+.staff{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.staff h3{font-size:26px;color:#fff}
+.staff p{color:#b5c8cb}
+.roles{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.roles li{background:#13343a;border-radius:12px;padding:12px 16px;font-size:15px}
+.roles b{color:#ffd3c2;margin-right:8px}
+@media(max-width:820px){.t1,.t2,.t3,.t4{grid-column:span 12}.t5,.t6,.t7{grid-column:span 6}.t7{display:none}.staff{grid-template-columns:1fr}}
+</style>
+<section class="band" id="athlete"><div class="wrap">
+  <div class="kick">운동</div>
+  <h2 class="rv">무대 위 선수로, 무대 뒤 운영진으로</h2>
+  <p class="lede rv">취미를 넘어 직접 대회에 출전하며 긴 목표를 매일의 훈련 계획으로 나누어 지켜 왔습니다. 올해는 선수로 서던 무대를 운영 스태프로 준비하는 경험도 했습니다.</p>
+  <div class="ath">
+    <button class="tile t1 rv" data-full="img/wngp.jpg"><img src="img/wngp.jpg" alt="2025 WNGP 수원 대회 무대 포즈" style="object-position:center 25%"><span class="cap"><b>2025 WNGP 수원 그랑프리</b>내추럴 보디빌딩 대회 그랑프리 수상</span></button>
+    <button class="tile t2 rv" data-full="img/mryonsei-stage.jpg"><img src="img/mryonsei-stage.jpg" alt="미스터 연세 대회 무대"><span class="cap"><b>제43회 Mr.Yonsei</b>-70kg 체급 우승, 전체 준우승</span></button>
+    <button class="tile t3 rv" data-full="img/team-1.jpg"><img src="img/team-1.jpg" alt="선수단 단체 사진"><span class="cap"><b>선수단 활동</b>함께 준비한 선수단 단체 촬영</span></button>
+    <button class="tile t4 rv" data-full="img/yt-mryonsei.jpg"><img src="img/yt-mryonsei.jpg" alt="미스터 연세 대회 영상 썸네일"><span class="cap"><b>유튜브 출연</b>미스터 연세 대회 영상, 운동 콘텐츠 출연</span></button>
+    <button class="tile t5 rv" data-full="img/mryonsei-pose.jpg"><img src="img/mryonsei-pose.jpg" alt="미스터 연세 무대 포즈"><span class="cap"><b>무대 포징</b></span></button>
+    <button class="tile t6 rv" data-full="img/team-3.jpg"><img src="img/team-3.jpg" alt="선수단 흑백 단체 사진"><span class="cap"><b>팀 촬영</b></span></button>
+    <button class="tile t7 rv" data-full="img/liftclub.jpg"><img src="img/liftclub.jpg" alt="역도부 바디프로필 단체 사진"><span class="cap"><b>역도부 바디프로필</b></span></button>
+  </div>
+  <div class="staff">
+    <button class="tile rv" data-full="img/staff-all.jpg" style="aspect-ratio:3/2"><img src="img/staff-all.jpg" alt="ANBC FINAL 무대 대회 운영진 전체 사진"><span class="cap"><b>대회 운영진 전체 사진</b>ANBC FINAL 무대에서</span></button>
+    <div class="rv">
+      <h3>2026 WNGP, MUSA, ANBC 고양 대회 운영 스태프</h3>
+      <p>(주)운동의모든것이 주최한 WNGP 고양, MUSA 고양, ANBC 고양 &amp; 파이널(프로전) 대회에서 운영 스태프로 참여했습니다. 2026년 12월 5일과 6일에 열린 대회가 순서대로 무사히 마무리되도록 도왔습니다.</p>
+      <ul class="roles">
+        <li><b>체크인</b>출전 선수의 등록 내용을 확인하고 체크인을 도왔습니다.</li>
+        <li><b>백스테이지</b>대기 중인 선수들을 출전 순서에 맞춰 무대로 안내했습니다.</li>
+        <li><b>현장</b>관객과 관계자를 안내하고 현장 설치와 철거를 함께했습니다.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ CREDENTIALS ============ -->
+<style>
+.cred{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:44px}
+.cred h3{font-size:17px;color:var(--teal2);padding-bottom:10px;border-bottom:2px solid var(--line);margin-bottom:6px}
+.cred dl{margin:0}
+.cred .it{padding:12px 0;border-bottom:1px solid var(--line)}
+.cred dt{font-weight:700;font-size:15px}
+.cred dd{margin:2px 0 0;color:var(--mute);font-size:14px}
+.cred .sc{float:right;font-weight:800;color:var(--ink);font-size:16px;white-space:nowrap}
+@media(max-width:860px){.cred{grid-template-columns:1fr}}
+</style>
+<section class="band" id="credentials"><div class="wrap">
+  <div class="kick">학력과 자격</div>
+  <h2 class="rv">공부해 온 것과 증명할 수 있는 것</h2>
+  <div class="cred">
+    <div class="rv"><h3>학력</h3><dl>
+      <div class="it"><dt>연세대학교 국제학대학원</dt><dd>국제통상, 금융, 경영(ITFM) 석사과정, 학위 수여 예정</dd></div>
+      <div class="it"><dt>경희대학교 국제학과</dt><dd>학사 졸업</dd></div>
+      <div class="it"><dt>경남대학교 물리치료학과</dt><dd>2020.03 ~ 2022.02 재학</dd></div>
+      <div class="it"><dt>육군 영어어학병</dt><dd>병역 필</dd></div>
+    </dl></div>
+    <div class="rv"><h3>어학</h3><dl>
+      <div class="it"><dt>TOEIC <span class="sc">975</span></dt><dd>LC 495, RC 480, 2026.09 응시</dd></div>
+      <div class="it"><dt>TOEFL iBT <span class="sc">105</span></dt><dd>R 28, L 30, S 25, W 22, 2024.02 응시</dd></div>
+      <div class="it"><dt>HSK 4급 <span class="sc">203</span></dt><dd>듣기 75, 독해 69, 쓰기 59, 2026.09 응시</dd></div>
+    </dl></div>
+    <div class="rv"><h3>교육과 자격</h3><dl>
+      <div class="it"><dt>대학생 무역실무 부트캠프</dt><dd>한국무역협회 무역아카데미, 2024.02 수료</dd></div>
+      <div class="it"><dt>LINC3.0 KHU Valley Start-Up 8기</dt><dd>경희대학교 LINC3.0 사업단, 2024.02 수료</dd></div>
+      <div class="it"><dt>Global Collaborative Summer Program</dt><dd>경희대학교, 2023 수료, 2024 조교</dd></div>
+      <div class="it"><dt>컴퓨터활용능력 2급</dt><dd>대한상공회의소, 2025.11 취득</dd></div>
+      <div class="it"><dt>운전면허 2종 보통</dt><dd>2020.02 취득</dd></div>
+    </dl></div>
+  </div>
+</div></section>
+
+<!-- ============ DOCS ============ -->
+<style>
+#docs{background:var(--soft)}
+.docs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px}
+.doc{border:0;padding:0;background:none;cursor:zoom-in;text-align:left;font-family:inherit;color:inherit}
+.doc .pg{aspect-ratio:1/1.414;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px rgba(10,40,45,.08);transition:transform .3s}
+.doc:hover .pg{transform:translateY(-4px)}
+.doc img{width:100%;height:100%;object-fit:cover;object-position:top}
+.doc span{display:block;font-size:14px;margin-top:10px;line-height:1.4}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+@media(max-width:900px){.docs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.docs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="docs"><div class="wrap">
+  <div class="kick">증명서</div>
+  <h2 class="rv">경력증명서와 성적표</h2>
+  <p class="lede rv">누르면 크게 볼 수 있습니다. 공개용이라 생년월일, 주소, 연락처, 수험번호 같은 개인정보는 가렸습니다. 수업 사진 속 학생들의 얼굴도 모자이크했습니다.</p>
+  <div class="docs" id="docGrid"></div>
+  <p class="note">전체 자료는 개인정보를 가린 <a href="chanho-chung-portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF</a>로도 볼 수 있습니다.</p>
+</div></section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.contact{background:var(--teal);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{opacity:.88;max-width:52ch;margin:0 auto 28px}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.contact .btn{border-color:rgba(255,255,255,.6)}
+.mail{font-size:15px;opacity:.9;margin-top:18px}
+#copied{display:inline-block;min-width:6em}
+footer{padding:26px 0;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>함께 일할 기회를 기다립니다</h2>
+  <p>포트폴리오에 담지 못한 이야기는 직접 만나 들려드리고 싶습니다. 편하게 연락 주세요.</p>
+  <div class="row">
+    <a class="btn fill" href="mailto:benedict0314@gmail.com">이메일 보내기</a>
+    <button class="btn" id="copyMail" type="button">이메일 주소 복사</button>
+    <a class="btn" href="https://www.linkedin.com/in/alden0314" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="chanho-chung-portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF</a>
+  </div>
+  <div class="mail">benedict0314@gmail.com <span id="copied" aria-live="polite"></span></div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 정찬호 Chan Ho Chung</span><span>직접 기획하고 AI와 함께 만들었습니다</span></div></footer>
+
+<!-- ============ LIGHTBOX and LIVE ============ -->
+<style>
+.ov{position:fixed;inset:0;z-index:100;background:rgba(6,18,21,.88);display:none;align-items:center;justify-content:center;padding:24px}
+.ov.on{display:flex}
+.ov img{max-width:min(1100px,100%);max-height:86vh;border-radius:10px;background:#fff}
+.ov .cl{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+.ov .lcap{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#dce8ea;font-size:14px}
+.device{width:min(390px,92vw);height:min(800px,84vh);border-radius:40px;border:10px solid #0e1a1e;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.device iframe{width:100%;height:100%;border:0}
+.livehint{position:absolute;top:22px;left:0;right:0;text-align:center;color:#dce8ea;font-size:13px;padding:0 70px}
+</style>
+<div class="ov" id="lb" role="dialog" aria-modal="true" aria-label="크게 보기"><button class="cl" aria-label="닫기">&times;</button><img alt=""><div class="lcap"></div></div>
+<div class="ov" id="live" role="dialog" aria-modal="true" aria-label="앱 체험"><button class="cl" aria-label="닫기">&times;</button><div class="livehint"></div><div class="device"><iframe title="앱 미리보기" loading="lazy"></iframe></div></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jobs = [
+  {when:'2026 ~ 현재', role:'연구조교 및 강의조교', org:'연세대학교 국제학대학원', now:true,
+   items:['교수님 연구와 강의를 보조하며 과목 시험 채점을 맡고 있습니다','International Finance 수업의 과제 공지 작성과 LearnUS 제출 폴더 관리','학부 International Economics 수업 공지 게시'], pics:[]},
+  {when:'2026.06 ~ 2026.08', role:'디지털통상 산학협력 인턴', org:'사단법인 소비자안전표준연구소, 연세대 국제학대학원 공동 프로그램, 120시간',
+   items:['해외 표준화기관의 소비자안전 분야 표준 제정 현황 조사','신규 표준안과 국가 및 지역별 기존 표준 간 격차 분석, 디지털통상 규범 동향 조사','ISO 표준 개발 단계, 문서 체계, 위원회 구조 등 실무 용어를 국문과 영문으로 정리','조사 내용을 바탕으로 디지털통상 관련 소논문 여러 편 작성(경로의존적 최적화 Path Dependent Optimization 포함)'],
+   pics:[['img/icss-zoom.jpg','연구팀 온라인 회의 참여 장면']]},
+  {when:'2025.06 ~ 2025.08', role:'2025 여름 인턴', org:'동아시아연구원(EAI), 상근',
+   items:['설문 문항과 그래프, 수치자료를 대조해 행사 자료 검수','EAI 아카데미 강의별 평가 설문을 엑셀로 정리','아카데미와 대외 행사 준비 및 진행 지원','지도 담당 연구원의 추천서를 받았습니다'],
+   pics:[['img/eai-cert.jpg','2025년 여름 인턴십 관련 증서'],['docs/eai-letter.jpg','지도 담당자 추천서']]},
+  {when:'2025.02 ~ 2025.06', role:'영어체육, 영어축구 강사', org:'(주)호아스쿨, 계약직 파트타임 전문강사',
+   items:['영어로 진행하는 체육과 축구 수업 운영','학생의 이해 수준에 맞춰 동작과 규칙을 영어로 설명'], pics:[['img/hoa-2.jpg','영어체육 수업 진행'],['img/hoa-3.jpg','영어체육 수업 현장'],['img/hoa-1.jpg','수업을 마치고 학생들과 함께']]},
+  {when:'2024.09 ~ 2024.12', role:'전시팀 학생 인턴사원', org:'한국전람(주), 전시컨벤션 사업 보조, 풀타임 상근',
+   items:['금속산업대전, 해외 유학 박람회와 소규모 행사의 준비와 현장 운영 지원','해외 참가업체와 바이어 문의 대응, 현장 미팅과 행사 진행 보조','견적서와 납품 서류 작성 지원, 판매 기록과 후속 확인 사항 정리','전시장 도면, 참가업체 안내와 홍보물 준비'],
+   pics:[['img/fair-booth.jpg','해외 유학 박람회 현장'],['img/fair-meeting.jpg','참가업체 응대'],['img/fair-1.jpg','금속산업대전 현장'],['img/fair-2.jpg','행사 운영 현장'],['img/fair-3.jpg','해외 참가업체와 교류']]},
+  {when:'2024.06 ~ 2024.07', role:'Global Collaborative 2024 Summer Program 조교', org:'경희대학교 미래문명원',
+   items:['Understanding Diversity in Contemporary Korea 수업의 출결, 수업자료, 과제 관리','도움이 필요한 학생 대상 개별 튜터링','프로그램 행정 지원'],
+   pics:[['img/gc-group.jpg','Global Collaborative 2024 Summer Program']]},
+  {when:'2024.04 ~ 2024.08', role:'온라인 교육멘토링 학습멘토', org:'한국교육방송공사(EBS), 군인자녀 교육멘토링',
+   items:['멘티 2명과 48회차 영어 학습 멘토링 진행','온라인과 대면으로 학습 계획과 질문 지원'], pics:[]}
+];
+document.getElementById('jobs').innerHTML = jobs.map(j => `
+  <article class="job rv">
+    <div class="when"><b>${esc(j.when)}</b>${j.now?'<span class="tag">진행 중</span>':''}</div>
+    <div><h3>${esc(j.role)}</h3><div class="org">${esc(j.org)}</div>
+      <ul>${j.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>
+      ${j.pics.length?`<div class="pics">${j.pics.map(p=>`<button data-full="${esc(p[0])}" data-cap="${esc(p[1])}"><img src="${esc(p[0])}" alt="${esc(p[1])}" loading="lazy"></button>`).join('')}</div>`:''}
+    </div>
+  </article>`).join('');
+
+const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+const feat = (id, list) => document.getElementById(id).innerHTML = list.map(f=>`<li>${icon}<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div></li>`).join('');
+feat('gymFeat', [
+  ['카메라 실시간 자세 체크','MediaPipe가 브라우저 안에서 관절을 읽어 반복 횟수와 깊이를 알려주고, 영상은 기기 밖으로 보내지 않습니다'],
+  ['NVIDIA AI 코치','최근 운동, 회복도, 식단, 체성분을 읽고 종목별 다음 무게를 제안합니다'],
+  ['식약처 데이터 식단 기록','사진 한 장 또는 공공 영양 정보 검색으로 칼로리와 탄단지를 기록합니다'],
+  ['함께 쓰는 서비스','주간 랭킹과 길드, 퀘스트와 레벨로 지인들이 서로의 기록을 보며 함께 운동합니다']
+]);
+feat('cnFeat', [
+  ['FSRS 간격 반복 단어 카드','단어마다 다음 복습 시점을 계산하고 성조 색깔, 원어민 발음, 한자 풀이를 보여줍니다'],
+  ['실전 모의고사와 약점 분석','파트별 최근 40문제 정답률로 약한 파트를 찾고, 실제 시험처럼 시간을 잽니다'],
+  ['AI 문제 생성과 이중 검증','만든 문제를 다른 AI가 정답 없이 다시 풀어 보고 애매한 문제는 버립니다'],
+  ['비용과 보안 설계','Gemini 무료 등급과 ChatGPT 구독 연동으로 추가 비용을 줄이고 AI 키는 서버에만 둡니다']
+]);
+const rail = (id, list) => document.getElementById(id).innerHTML = list.map(s=>`<figure class="phone"><div class="scr"><img src="img/${esc(s[0])}" alt="${esc(s[1])} 화면" loading="lazy"></div><figcaption><b>${esc(s[1])}</b><span>${esc(s[2])}</span></figcaption></figure>`).join('');
+rail('gymRail', [
+  ['gym-home.jpg','홈 대시보드','주간 목표와 볼륨, 연속 운동 주차'],
+  ['old-set.jpg','세트 기록','1RM 기준 강도 추천과 휴식 타이머'],
+  ['old-posture.jpg','카메라 자세 체크','촬영 위치 안내 후 실시간 분석'],
+  ['old-coach.jpg','AI 코치','지난 기록과 RPE로 다음 무게 제안'],
+  ['gym-mfds.jpg','식약처 영양 정보','음식과 가공식품 5만 9천여 개'],
+  ['old-photodiet.jpg','사진 식단 기록','사진 속 음식의 영양소 계산'],
+  ['gym-load.jpg','주간 부하 분석','최근 4주 평균 대비 훈련량'],
+  ['gym-hex.jpg','육각 스탯','부위별 주간 볼륨과 회복도'],
+  ['gym-quests.jpg','일일 퀘스트','운동, 유산소, 단백질, 식단 기록'],
+  ['old-ranking.jpg','주간 랭킹','볼륨과 3대 중량, 유산소 순위'],
+  ['old-posing.jpg','대회 포징 가이드','종목별 심사 포인트와 규정 포즈']
+]);
+rail('cnRail', [
+  ['cn-home.jpg','오늘의 학습','하루 계획과 연속 학습일'],
+  ['cn-card.jpg','단어 카드','성조 색깔, 원어민 발음, 한자 풀이'],
+  ['cn-vocab.jpg','단어장','급수와 학습 상태별 검색'],
+  ['cn-question.jpg','모의고사 풀이','지문을 문장 단위로 다시 듣기'],
+  ['cn-mock.jpg','약점 분석','파트별 최근 정답률'],
+  ['cn-dictation.jpg','받아쓰기','틀린 글자를 바로 표시'],
+  ['cn-confuse.jpg','헷갈리는 단어 구별','유의어 짝을 예문 빈칸으로'],
+  ['cn-aitoast.jpg','AI 작업 알림','문제를 만드는 동안 다른 공부'],
+  ['cn-material.jpg','학습 자료','수업 자료, 문법, 노래와 영상']
+]);
+const docs = [
+  ['cert-ktf.jpg','한국전람 경력증명서'],['cert-icss.jpg','소비자안전표준연구소 이수 확인서'],['cert-eai.jpg','동아시아연구원 경력증명서'],
+  ['eai-letter.jpg','EAI 지도 담당자 추천서'],['cert-gc.jpg','경희대 Global Collaborative 조교 수료증'],['cert-hoaschool.jpg','호아스쿨 경력증명서'],
+  ['cert-ebs.jpg','EBS 학습멘토 활동확인서'],['toeic.jpg','TOEIC 성적표'],['hsk-toefl.jpg','HSK 4급과 TOEFL iBT 성적'],['certificates.jpg','무역실무, LINC3.0, 컴활 수료 자료']
+];
+document.getElementById('docGrid').innerHTML = docs.map(d=>`<button class="doc rv" data-full="docs/${esc(d[0])}" data-cap="${esc(d[1])}"><div class="pg"><img src="docs/${esc(d[0])}" alt="${esc(d[1])}" loading="lazy"></div><span>${esc(d[1])}</span></button>`).join('');
+
+/* lightbox */
+const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lcap');
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-full]');
+  if (t) { lbImg.src = t.dataset.full; lbImg.alt = t.dataset.cap || t.querySelector('img')?.alt || ''; lbCap.textContent = lbImg.alt; lb.classList.add('on'); lb.querySelector('.cl').focus(); }
+  const n = e.target.closest('.galnav button');
+  if (n) { const r = document.getElementById(n.dataset.rail); r.scrollBy({left: n.dataset.d * r.clientWidth * .8, behavior:'smooth'}); }
+});
+const closeAll = () => { document.querySelectorAll('.ov.on').forEach(o=>o.classList.remove('on')); liveFrame.src = 'about:blank'; };
+document.querySelectorAll('.ov').forEach(o => o.addEventListener('click', e => { if (e.target === o || e.target.closest('.cl')) closeAll(); }));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeAll();
+  if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && document.activeElement?.closest?.('.gal')) {
+    const r = document.activeElement.closest('.gal').querySelector('.rail'); r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*r.clientWidth*.8, behavior:'smooth'});
+  }
+});
+
+/* live app preview: works when the site runs on its own domain (Vercel), not inside an embedded viewer */
+const live = document.getElementById('live'), liveFrame = live.querySelector('iframe'), liveHint = live.querySelector('.livehint');
+let framed = true; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+if (!framed) document.querySelectorAll('.live').forEach(b => { b.hidden = false; b.addEventListener('click', () => {
+  liveFrame.src = b.dataset.src; liveHint.textContent = b.dataset.name + ' 실제 앱입니다. 기록 기능은 회원가입 후 사용할 수 있어요.'; live.classList.add('on'); live.querySelector('.cl').focus();
+}); });
+
+/* copy email */
+const cm = document.getElementById('copyMail'), cp = document.getElementById('copied');
+cm.addEventListener('click', async () => { try { await navigator.clipboard.writeText('benedict0314@gmail.com'); cp.textContent = '복사했어요'; } catch (e) { cp.textContent = '주소를 직접 선택해 복사해 주세요'; } setTimeout(()=>cp.textContent='', 2500); });
+
+/* scroll reveal with GSAP */
+if (window.gsap && window.ScrollTrigger && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('js');
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from('.collage figure', {opacity:0, y:40, scale:.94, duration:.9, stagger:.12, ease:'power3.out'});
+  gsap.from('.hero h1, .hero p, .hero .cta, .facts', {opacity:0, y:24, duration:.8, stagger:.1, ease:'power2.out'});
+  ScrollTrigger.batch('.rv', {start:'top 88%', once:true, onEnter: els => gsap.to(els, {opacity:1, y:0, duration:.7, stagger:.08, ease:'power2.out'})});
+  addEventListener('load', () => ScrollTrigger.refresh());
+}
+}
+</script>
+</body>
+</html>
