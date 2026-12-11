@@ -100,7 +100,7 @@ h3{font-size:20px;line-height:1.35;margin:0;letter-spacing:-.01em}
     </div>
     <div class="facts">
       <div><b>975</b><span>TOEIC</span></div>
-      <div><b>105</b><span>TOEFL iBT</span></div>
+      <div><b>107</b><span>TOEFL iBT</span></div>
       <div><b>4급</b><span>HSK 203점</span></div>
       <div><b>그랑프리</b><span>2025 WNGP 수원</span></div>
     </div>
@@ -300,12 +300,11 @@ h3{font-size:20px;line-height:1.35;margin:0;letter-spacing:-.01em}
     <div class="rv"><h3>학력</h3><dl>
       <div class="it"><dt>연세대학교 국제학대학원</dt><dd>국제통상, 금융, 경영(ITFM) 석사과정, 학위 수여 예정</dd></div>
       <div class="it"><dt>경희대학교 국제학과</dt><dd>학사 졸업</dd></div>
-      <div class="it"><dt>경남대학교 물리치료학과</dt><dd>2020.03 ~ 2022.02 재학</dd></div>
       <div class="it"><dt>육군 영어어학병</dt><dd>병역 필</dd></div>
     </dl></div>
     <div class="rv"><h3>어학</h3><dl>
       <div class="it"><dt>TOEIC <span class="sc">975</span></dt><dd>LC 495, RC 480, 2026.09 응시</dd></div>
-      <div class="it"><dt>TOEFL iBT <span class="sc">105</span></dt><dd>R 28, L 30, S 25, W 22, 2024.02 응시</dd></div>
+      <div class="it"><dt>TOEFL iBT <span class="sc">107</span></dt><dd>R 30, L 30, S 25, W 22, 2024.02 응시</dd></div>
       <div class="it"><dt>HSK 4급 <span class="sc">203</span></dt><dd>듣기 75, 독해 69, 쓰기 59, 2026.09 응시</dd></div>
     </dl></div>
     <div class="rv"><h3>교육과 자격</h3><dl>
@@ -321,7 +320,7 @@ h3{font-size:20px;line-height:1.35;margin:0;letter-spacing:-.01em}
 <!-- ============ DOCS ============ -->
 <style>
 #docs{background:var(--soft)}
-.docs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px}
+.docs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
 .doc{border:0;padding:0;background:none;cursor:zoom-in;text-align:left;font-family:inherit;color:inherit}
 .doc .pg{aspect-ratio:1/1.414;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px rgba(10,40,45,.08);transition:transform .3s}
 .doc:hover .pg{transform:translateY(-4px)}
@@ -385,8 +384,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jobs = [
-  {when:'2026 ~ 현재', role:'연구조교 및 강의조교', org:'연세대학교 국제학대학원', now:true,
-   items:['교수님 연구와 강의를 보조하며 과목 시험 채점을 맡고 있습니다','International Finance 수업의 과제 공지 작성과 LearnUS 제출 폴더 관리','학부 International Economics 수업 공지 게시'], pics:[]},
+  {when:'2026.09 ~ 현재', role:'연구조교 및 강의조교', org:'연세대학교 국제학대학원, Graduate Research Assistant 계약', now:true,
+   items:['교수님 연구와 강의를 보조하며 과목 시험 채점을 맡고 있습니다','International Finance 수업의 과제 공지 작성과 LearnUS 제출 폴더 관리','학부 International Economics 수업 공지 게시'], pics:[['docs/cert-yonsei-ta.jpg','국제학대학원 조교 계약서']]},
   {when:'2026.06 ~ 2026.08', role:'디지털통상 산학협력 인턴', org:'사단법인 소비자안전표준연구소, 연세대 국제학대학원 공동 프로그램, 120시간',
    items:['해외 표준화기관의 소비자안전 분야 표준 제정 현황 조사','신규 표준안과 국가 및 지역별 기존 표준 간 격차 분석, 디지털통상 규범 동향 조사','ISO 표준 개발 단계, 문서 체계, 위원회 구조 등 실무 용어를 국문과 영문으로 정리','조사 내용을 바탕으로 디지털통상 관련 소논문 여러 편 작성(경로의존적 최적화 Path Dependent Optimization 포함)'],
    pics:[['img/icss-zoom.jpg','연구팀 온라인 회의 참여 장면']]},
@@ -453,7 +452,7 @@ rail('cnRail', [
   ['cn-material.jpg','학습 자료','수업 자료, 문법, 노래와 영상']
 ]);
 const docs = [
-  ['cert-ktf.jpg','한국전람 경력증명서'],['cert-icss.jpg','소비자안전표준연구소 이수 확인서'],['cert-eai.jpg','동아시아연구원 경력증명서'],
+  ['cert-yonsei-ta.jpg','연세대 국제학대학원 조교 계약서'],['cert-ktf.jpg','한국전람 경력증명서'],['cert-icss.jpg','소비자안전표준연구소 이수 확인서'],['cert-eai.jpg','동아시아연구원 경력증명서'],
   ['eai-letter.jpg','EAI 지도 담당자 추천서'],['cert-gc.jpg','경희대 Global Collaborative 조교 수료증'],['cert-hoaschool.jpg','호아스쿨 경력증명서'],
   ['cert-ebs.jpg','EBS 학습멘토 활동확인서'],['toeic.jpg','TOEIC 성적표'],['hsk-toefl.jpg','HSK 4급과 TOEFL iBT 성적'],['certificates.jpg','무역실무, LINC3.0, 컴활 수료 자료']
 ];
